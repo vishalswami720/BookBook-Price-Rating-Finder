@@ -1,14 +1,14 @@
-# Book Price & Rating Finder 
+Book Price & Rating Finder 
 
 A beginner-friendly Python web scraping project that extracts book information from Books to Scrape, processes the collected data using Pandas, and finds books based on user-selected rating and price.
 
-## Project Overview
+Project Overview
 
 This project collects book information from multiple pages of the Books to Scrape website.
 
 The extracted data is stored in a CSV file and processed using Pandas. Users can enter their preferred rating and minimum price to find matching books.
 
-## Features
+Features
 
 - Extract book titles.
 - Extract book prices.
@@ -21,7 +21,7 @@ The extracted data is stored in a CSV file and processed using Pandas. Users can
 - Filter books using rating and price.
 - Display the top 10 matching books.
 
-## Technologies Used
+Technologies Used
 
 - Python
 - Requests
@@ -29,7 +29,7 @@ The extracted data is stored in a CSV file and processed using Pandas. Users can
 - Pandas
 - Google Colab
 
-## Data Source
+Data Source
 
 https://books.toscrape.com/
 
@@ -45,7 +45,7 @@ https://books.toscrape.com/
 8. Accept rating and price from the user.
 9. Filter matching books and display the top 10 results.
 
-## Dataset Columns
+Dataset Columns
 
 | Column | Description |
 |---|---|
@@ -54,7 +54,7 @@ https://books.toscrape.com/
 | Rating | Book rating (1–5) |
 | Book_URL | Individual book page |
 
-## Installation
+Installation
 
 Install the required libraries:
 
@@ -62,7 +62,7 @@ Install the required libraries:
 pip install requests beautifulsoup4 pandas
 ```
 
-## How to Run
+How to Run
 
 1. Open the project notebook in Google Colab.
 2. Run the installation and scraping cells.
@@ -71,7 +71,7 @@ pip install requests beautifulsoup4 pandas
 5. Enter your minimum book price.
 6. View the matching books.
 
-## Example
+Example
 
 Input:
 
@@ -82,7 +82,7 @@ Output:
 
 Displays up to 10 books with a rating of 5 and a price greater than or equal to £40.
 
-## What I Learned
+What I Learned
 
 - Understanding HTML structure.
 - Extracting information using BeautifulSoup.
@@ -91,7 +91,7 @@ Displays up to 10 books with a rating of 5 and a price greater than or equal to 
 - Data cleaning and preprocessing using Pandas.
 - Type conversion and conditional filtering.
 
-## Future Improvements
+Future Improvements
 
 - Add sorting by price.
 - Add a graphical user interface.
